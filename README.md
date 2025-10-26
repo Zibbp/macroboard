@@ -2,7 +2,7 @@
 
 My first attempt at making a custom Macro Keyboard.
 
-I've had a similar macro keyboard for awhile, it's convenient for audio control and the random keybinding in application (F13-F24). I've never been satisfied with the proprietary or sketchy software that most cheap Macro Keyboards use. That reason is why I decided to create my own.
+I've had a similar macro keyboard for awhile, it's convenient for audio control and the random keybinding in applications (F13-F24). I've never been satisfied with the proprietary or sketchy software that most cheap Macro Keyboards use. That reason is why I decided to create my own.
 
 ## User Guide
 
@@ -26,7 +26,7 @@ Follow the qmk-vial instructions to get started then copy in the [macroboard](ma
 - 12x Keycaps
 - 12x 1N4148 diode
 - 1x RP2040-Zero
-- 1x 1x Rotary Encoder (with button)
+- 1x Rotary Encoder (with button though the button doesn't actually work in this first design)
 - 3D printer for the case
 
 ### PCB
